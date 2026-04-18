@@ -1,0 +1,59 @@
+.colors-1,
+.colors-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 70px;
+    min-height: 430px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 40px;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+.colors-2{
+    position: absolute;
+    top: 20px;
+    left: 100px;
+}
+
+.color{
+    width: 50px;
+    height: 50px;
+    border: 1px solid white;
+    outline: none;
+    background-color: white;
+    cursor: pointer;
+}
+
+.color:nth-of-type(1) {
+    background-color: red;
+}
+.color:nth-of-type(2) {
+    background-color: blue;
+}
+.color:nth-of-type(3) {
+    background-color: yellow;
+}
+.color:nth-of-type(4) {
+    background-color: green;
+}
+.color:nth-of-type(5) {
+    background-color: black;
+}
+
+.inner {
+    position: absolute;
+    left: 500px;
+    top: 120px;
+    display: flex;
+    gap: 40px;
+}
+
+.kvadratik{
+    width: 200px;
+    height: 200px;
+    border: 1px solid white;
+}
